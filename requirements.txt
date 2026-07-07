@@ -1,0 +1,5 @@
+faster-whisper
+pydub
+fastapi
+uvicorn
+python-multipart
